@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sound-here": {
+      "url": "https://soundhere.com/.well-known/mcp/campaign-guide"
+    }
+  }
+}

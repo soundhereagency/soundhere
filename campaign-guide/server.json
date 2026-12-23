@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.soundhere/campaign-guide",
+  "title": "Sound Here Campaign Guide",
+  "description": "Plan street team, brand ambassador and yard sign campaigns in 70+ U.S. markets with Sound Here.",
+  "version": "1.2.0",
+  "websiteUrl": "https://soundhere.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://soundhere.com/.well-known/mcp/campaign-guide"
+    }
+  ]
+}
