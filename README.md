@@ -6,6 +6,8 @@ Sound Here plans and runs in-person marketing campaigns for brands, films, music
 
 🌐 [soundhere.com](https://soundhere.com/) · 📞 Call or text (512) 831-3661 · ✉️ [Contact form](https://soundhere.com/contact/)
 
+Find us: [YouTube](https://www.youtube.com/channel/UCdddzVJFJ7cuGkJ6n7KslOw) · [X](https://x.com/soundherestreet) · [Facebook](https://facebook.com/soundherestreet) · [TikTok](https://www.tiktok.com/@s0undhere) · [Wikidata](https://www.wikidata.org/wiki/Q142885672)
+
 This repository holds Sound Here's **public tools and documentation**, starting with the **Campaign Guide**, a public MCP server that lets AI assistants plan campaigns with us. Our client work and internal systems are private and are not published here.
 
 ---
